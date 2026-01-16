@@ -1,0 +1,5 @@
+transaction_id,amount,transaction_hour,location,risk_score
+1,1200,2,International,0.92
+2,50,14,Local,0.10
+3,5000,1,International,0.95
+4,200,10,Local,0.20
